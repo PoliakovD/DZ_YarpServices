@@ -2,6 +2,7 @@
   <Folder Name="/Infrastructure/">
     <File Path="compose.yaml" />
   </Folder>
+  <Project Path="Api_Gateway/Api_Gateway.csproj" />
   <Project Path="OrderService/OrderService.csproj" />
   <Project Path="Shared/Shared.csproj" />
   <Project Path="UserService/UserService.csproj" />

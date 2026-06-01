@@ -1,4 +1,4 @@
-@UserService_HostAddress = http://localhost:5156
+@UserService_HostAddress = http://localhost:5140
 
 ###
 POST {{UserService_HostAddress}}/api/users
@@ -6,9 +6,9 @@ Content-Type: application/json
 
 {
   "Username": "TestUser",
-  "Email": "Test@test1.test.ru"
+  "Email": "Test@test133.test.ru"
 }
 
 ###
-GET {{UserService_HostAddress}}/api/users/f195c9cf-486b-4933-8d44-56931bc33188
+GET {{UserService_HostAddress}}/api/users/4e078d9a-1704-408e-b1f9-7e23c65047b8
 Accept: application/json
